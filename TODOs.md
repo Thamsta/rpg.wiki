@@ -1,3 +1,3 @@
-Saves
-Inventory/Gold
-Combat
+Saves   
+Inventory/Gold   
+Combat   
