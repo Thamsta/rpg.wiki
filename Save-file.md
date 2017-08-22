@@ -2,3 +2,4 @@
 HP  
 Room  
 Story progression   
+Gold   
