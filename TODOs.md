@@ -6,4 +6,7 @@ Enemies need idle movement
 Pushback on attacks   
 ### Dialogue system   
 ### Story system   
-### Start Menu
+### Start Menu   
+### Graphic   
+set colorcode   
+
