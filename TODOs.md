@@ -8,5 +8,5 @@ Pushback on attacks
 ### Story system   
 ### Start Menu   
 ### Graphic   
-set colorcode   
+Set colorcode   
 
