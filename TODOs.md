@@ -5,6 +5,7 @@ Chests now contain gold which can be collected
 Pushback on attacks   
 ### Dialogue system   
 ### Story system   
+How to save story progression   
 ### Start Menu   
 ### Graphic   
 Set colorcode   
